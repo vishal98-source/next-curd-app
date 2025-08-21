@@ -1,0 +1,152 @@
+.input {
+    height: 35px;
+    width: 300px;
+    display: block;
+    margin: auto;
+    margin-bottom: 20px;
+    padding-left: 10px;
+}
+
+.btn {
+    height: 35px;
+    width: 300px;
+    display: block;
+    margin: auto;
+    margin-bottom: 20px;
+    background-color: skyblue;
+}
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.input {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0px 0px 6px rgba(74, 144, 226, 0.4);
+}
+
+.btn {
+  margin-top: 10px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #357ab7;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0px);
+}
+
+.table-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.table-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  text-align: left;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.product-table thead {
+  background: #4a90e2;
+  color: white;
+}
+
+.product-table th {
+  padding: 12px 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.product-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  color: #444;
+}
+
+.product-table tbody tr:hover {
+  background: #f1f6ff;
+  transition: 0.3s;
+}
+
+.product-table tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.table-container {
+  overflow-x: auto;
+}
